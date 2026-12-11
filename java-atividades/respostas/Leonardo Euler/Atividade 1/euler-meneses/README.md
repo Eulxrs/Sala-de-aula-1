@@ -21,12 +21,3 @@ Cada atividade está isolada em seu próprio pacote (`atividade01` a `atividade1
 | `atividade11` | `Televisao` | Validação de limites de intervalo (`0` a `100`) |
 | `atividade12` | `Produto` | Movimentação de estoque sem permitir saldo negativo |
 | `atividade13` | `ArCondicionado` | Controle de estado e faixa térmica (`16 °C` a `30 °C`) |
-
-## 🚀 Como Executar
-
-Dentro do diretório raiz da sua pasta, compile e execute qualquer atividade pelo terminal:
-
-```bash
-javac atividade01/*.java
-java atividade01.Main
-```
